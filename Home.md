@@ -12,7 +12,7 @@ Cloud
 
 # Introduction
 
-Two sentence introduction
+Apache OpenWhisk is a serverless, open source cloud platform that executes functions in response to events at any scale.  Our podcast downloader gets users started with IBM Cloud's implementation of OpenWhisk: Cloud Functions.
 
 # Author
 
