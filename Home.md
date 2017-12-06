@@ -22,13 +22,9 @@ By David Liu
 
 https://github.com/IBM/PodcastDownloader
 
-# Demo
-
-* link to demo video
-
 # Video
 
-* link to youtube video
+* https://www.youtube.com/watch?v=95hDtAAzNnw
 
 # Overview
 
@@ -38,13 +34,16 @@ When the reader has completed this journey, they will understand how to:
 
 * basic ideas of Apache serverless platform OpenWhisk
 * build distributed microservices apps
+* utilize IBM Cloud Object Storage service
 
 # Flow
 
 ![](https://github.com/IBM/PodcastDownloader/blob/master/pics/architecture.png)
 
-1. Step 1
-2. Step 2
+1. A local python app with MySQL backend is set up.
+2. User packages Python Actions with a virtual environment in a zip file and uploads to IBM Cloud Functions.
+3. User interacts with local app to invoke Action.
+4. Data is stored in Object Storage OpenStack Swift.
 
 # Included components
 
@@ -56,7 +55,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-## Made My First OpenWhisk App
+## Invoked my first OpenWhisk action
 
 ## Olaph Wagoner
 
