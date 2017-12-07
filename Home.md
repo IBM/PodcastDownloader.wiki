@@ -63,4 +63,5 @@ When the reader has completed this journey, they will understand how to:
 
 # Links
 
-* [title](link): description
+* [OpenWhisk](https://openwhisk.apache.org/): Apache OpenWhisk is a serverless event-based programming service and an Apache Incubator project.
+* [OpenStack Swift](https://wiki.openstack.org/wiki/Swift): Swift is a widely-used and popular object storage system provided under the Apache 2 open source license.
