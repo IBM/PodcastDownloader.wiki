@@ -59,7 +59,7 @@ When the reader has completed this journey, they will understand how to:
 
 ## Olaph Wagoner
 
-## Blog Content
+## http://developer.ibm.com/code/?p=28433&preview=1&_ppp=415303d407
 
 # Links
 
