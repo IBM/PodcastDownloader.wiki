@@ -66,3 +66,6 @@ When the reader has completed this journey, they will understand how to:
 
 * [OpenWhisk](https://openwhisk.apache.org/): Apache OpenWhisk is a serverless event-based programming service and an Apache Incubator project.
 * [OpenStack Swift](https://wiki.openstack.org/wiki/Swift): Swift is a widely-used and popular object storage system provided under the Apache 2 open source license.
+* [Using IBM Object Storage in Bluemix, with Python](https://developer.ibm.com/recipes/tutorials/using-ibm-object-storage-in-bluemix-with-python/): Learn the components you will need to use IBM Object storage and Python
+* [IBM Delves into Serverless Function Orchestration with the Open Source Composer Tool](https://thenewstack.io/ibm-composer-provides-way-orchestrate-multiple-serverless-functions/): Article about new software released by IBM Research
+* [Automatically scale to handle peaks in banking transaction demand ](https://developer.ibm.com/code/patterns/automatically-scale-to-handle-peaks-in-banking-transaction-demand/): Another Code Pattern that utilizes Cloud Functions and Object Storage
